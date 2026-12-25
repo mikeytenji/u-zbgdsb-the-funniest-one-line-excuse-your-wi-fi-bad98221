@@ -1,12 +1,12 @@
-// Router excuse entry: both Wi-Fi bands were busy at once, the slow
-// 2.4 GHz band carrying the words and the fast 5 GHz band carrying
-// the passive aggression, so the router dropped the call before the
-// two streams could collide in the same conversation.
+// Router excuse entry: the router's DNS resolved the caller's boss
+// to 127.0.0.1, the loopback address, so the caller was arguing
+// with themselves; the router dropped the call before they could
+// win that argument.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { isAbsolute, join, resolve } from "node:path";
 
 const LINE =
-  "Sorry, your call was using both bands: 2.4 GHz for words and 5 GHz for passive aggression.";
+  "My DNS resolved your boss to 127.0.0.1, so I dropped the call before you won the argument with yourself.";
 const NEWLINE = String.fromCharCode(10);
 
 function checkLine(text: string): void {

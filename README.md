@@ -5,9 +5,9 @@
 [![make.fun reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/mikeytenji/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
 
 A tiny TypeScript program that writes one excuse line to entry.txt.
-The router claims the call used both bands at once: 2.4 GHz carried
-the words while 5 GHz carried the passive aggression, so it dropped
-the call before the two streams collided. The line is 90 characters,
+The router claims its DNS resolved your boss to 127.0.0.1, the
+loopback address, so you were arguing with yourself and it dropped
+the call before you could win. The line is 104 characters,
 inside the 160-character gate, and the program validates it before
 writing: not only white space, no control characters, one line.
 The output directory comes from MAKEFUN_OUTPUT_DIR, used as-is when
